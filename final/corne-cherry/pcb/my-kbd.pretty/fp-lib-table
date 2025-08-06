@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "my-kbd")(type "KiCad")(uri "/home/sahand/w/my-corne/final/corne-cherry/pcb/my-kbd.pretty")(options "")(descr ""))
+)

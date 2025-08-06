@@ -1,0 +1,118 @@
+(footprint "Breakaway_Tabs"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at -0.05 -2.4 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "49785a49-abb7-427a-a0c8-fdb734ed7f4b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Breakaway_Tabs"
+		(at -0.05 0.75 0)
+		(layer "F.Fab")
+		(uuid "5a31ccb7-b6d1-4836-b6aa-367f6bda8ba5")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ed9af235-8c9a-44ea-a42e-06d502dce4ae")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "fb0a2821-405f-4843-9ba9-0adbd4034660")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(pad "" np_thru_hole circle
+		(at -2.375 0)
+		(size 0.3 0.3)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(uuid "ed42800d-c93c-49f7-882f-0428997c71ee")
+	)
+	(pad "" np_thru_hole circle
+		(at -1.78125 0)
+		(size 0.3 0.3)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(uuid "977fc08e-36c5-461f-9484-768f788e7266")
+	)
+	(pad "" np_thru_hole circle
+		(at -1.1875 0)
+		(size 0.3 0.3)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(uuid "a55b4671-5b43-4153-ba0f-42d0c5f79cf2")
+	)
+	(pad "" np_thru_hole circle
+		(at -0.59375 0)
+		(size 0.3 0.3)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(uuid "cdf3913a-7ae2-44cf-a0f6-7131165a4130")
+	)
+	(pad "" np_thru_hole circle
+		(at 0 0)
+		(size 0.3 0.3)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(uuid "844a8c07-2c2b-4882-9a7d-a7a036ee3421")
+	)
+	(pad "" np_thru_hole circle
+		(at 0.59375 0)
+		(size 0.3 0.3)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(uuid "781e6ef2-bcf1-4d77-befd-cf432cc7d88d")
+	)
+	(pad "" np_thru_hole circle
+		(at 1.1875 0)
+		(size 0.3 0.3)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(uuid "671d43c2-2ac4-4e89-a916-a4f9779e7e35")
+	)
+	(pad "" np_thru_hole circle
+		(at 1.78125 0)
+		(size 0.3 0.3)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(uuid "3a539edf-5df0-4a5d-b3ee-eb94dd6e3ff9")
+	)
+	(pad "" np_thru_hole circle
+		(at 2.375 0)
+		(size 0.3 0.3)
+		(drill 0.3)
+		(layers "*.Cu" "*.Mask")
+		(uuid "069489de-2f01-48d2-8b76-daf1defcce4a")
+	)
+	(embedded_fonts no)
+)

@@ -1,4 +1,4 @@
-26432121801218670
+26451421167327671
 Audio_Module
 Reverb_BTDR-1H
 Digital Reverberation Unit, http://www.belton.co.kr/inc/downfile.php?seq=17&file=pdf (footprint from http://www.uk-electronic.de/PDF/BTDR-1.pdf)
@@ -105601,10 +105601,87 @@ Varistor VF
 0
 2
 2
+kbd
+CherryMX_Hotswap
+
+
+0
+2
+2
 keyboard-cone
 LED_SK6812MINI_PLCC4_3.5x3.5mm_P1.75mm
 3.5mm x 3.5mm PLCC4 Addressable RGB LED NeoPixel, https://cdn-shop.adafruit.com/product-files/2686/SK6812MINI_REV.01-1-2.pdf
 LED RGB NeoPixel Mini PLCC-4 3535
 0
 8
+4
+my-kbd
+Breakaway_Tabs
+
+
+0
+0
+0
+my-kbd
+CherryMX_Hotswap
+
+
+0
+2
+2
+my-kbd
+CherryMX_Hotswap_1.5u
+
+
+0
+2
+2
+my-kbd
+D3_SMD_v2
+Resitance 3 pas
+R
+0
+2
+2
+my-kbd
+LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm
+https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf
+LED RGB NeoPixel
+0
+4
+4
+my-kbd
+M2_HOLE_v2
+Mounting Hole 2.2mm, no annular, M2
+mounting hole 2.2mm no annular m2
+0
+0
+0
+my-kbd
+MJ-4PP-9_1side
+
+
+0
+4
+4
+my-kbd
+OLED_1side
+Connecteur 6 pins
+CONN DEV
+0
+4
+4
+my-kbd
+Untitled
+
+
+0
+4
+4
+my-kbd
+YS-SK6812MINI-E
+
+
+0
+4
 4
