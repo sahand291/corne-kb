@@ -1,0 +1,163 @@
+(footprint "OLED_1side"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "Connecteur 6 pins")
+	(tags "CONN DEV")
+	(property "Reference" "REF**"
+		(at 3.7 2.1 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d8b947ab-4f5c-493a-8b99-2e46f25bfe62")
+		(effects
+			(font
+				(size 0.8128 0.8128)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "OLED"
+		(at 3.6 3.3 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "0e812fdc-2807-46d9-bbe5-fd9d89cc572f")
+		(effects
+			(font
+				(size 0.8128 0.8128)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "2790146b-fbad-40cf-81c0-456e33ccbe93")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "377b3578-7664-478f-8f6c-aafd406892ce")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_line
+		(start -1.15 -1.15)
+		(end 8.75 -1.15)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "095906aa-6f7a-4fdf-8d5e-c68e83eb8ce4")
+	)
+	(fp_line
+		(start -1.15 1.15)
+		(end -1.15 -1.15)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "b63a83d5-153f-4064-8eec-634fb0fd74e3")
+	)
+	(fp_line
+		(start -1.15 1.15)
+		(end 8.75 1.15)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c71d231b-0f8b-46d6-90ff-42b08c082ff8")
+	)
+	(fp_line
+		(start 8.75 -1.15)
+		(end 8.75 1.15)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "8c47c79f-0718-4e74-88fd-d68c89a8fbd7")
+	)
+	(fp_text user "OLED"
+		(at 3.75 2 0)
+		(layer "F.SilkS")
+		(uuid "147ddc97-a27c-449c-94f4-a1b9b8e3d4e7")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole oval
+		(at 0 0)
+		(size 1.397 1.778)
+		(drill 0.8128)
+		(layers "*.Cu" "B.Mask")
+		(remove_unused_layers no)
+		(uuid "ce823545-4516-48dd-a72c-4627a0f92c99")
+	)
+	(pad "2" thru_hole oval
+		(at 2.54 0)
+		(size 1.397 1.778)
+		(drill 0.8128)
+		(layers "*.Cu" "B.Mask")
+		(remove_unused_layers no)
+		(uuid "789cea06-5ccc-4f74-a64d-36d66d4c40af")
+	)
+	(pad "3" thru_hole oval
+		(at 5.08 0)
+		(size 1.397 1.778)
+		(drill 0.8128)
+		(layers "*.Cu" "B.Mask")
+		(remove_unused_layers no)
+		(uuid "b2ba117c-3b53-4ebe-a2c4-7c79cf77709e")
+	)
+	(pad "4" thru_hole oval
+		(at 7.62 0)
+		(size 1.397 1.778)
+		(drill 0.8128)
+		(layers "*.Cu" "B.Mask")
+		(remove_unused_layers no)
+		(uuid "4c5a699b-ecbb-4559-82a4-e9db6935c303")
+	)
+	(embedded_fonts no)
+	(model "/Users/foostan/src/github.com/foostan/kbd/kicad-packages3D/kbd.3dshapes/pin-header-1x4.step"
+		(offset
+			(xyz 3.8 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+	(model "/Users/foostan/src/github.com/foostan/kbd/kicad-packages3D/kbd.3dshapes/OLED-Module-with-Pins.step"
+		(offset
+			(xyz 3.8 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

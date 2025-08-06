@@ -1,0 +1,332 @@
+(footprint "YS-SK6812MINI-E"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "LED27"
+		(at 0.227284 -2.768668 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "95b8e19c-ea44-4d5e-ab3d-e3c8ed912de1")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "YS-SK6812MINI-E"
+		(at -0.090905 2.532453 0)
+		(layer "F.Fab")
+		(uuid "bdb81aa7-686a-4018-8dd4-7946e04b963f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "B.Fab")
+		(hide yes)
+		(uuid "fa4c3980-abc7-4c81-bdf1-ef70ca47434c")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "B.Fab")
+		(hide yes)
+		(uuid "b50a389a-6347-4df4-ae20-00e12d702430")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(attr smd allow_soldermask_bridges)
+	(fp_line
+		(start -3.9 0.25)
+		(end -3.9 1.85)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "996d6f65-c7d7-411f-a452-7d17463a8547")
+	)
+	(fp_line
+		(start -3.9 1.85)
+		(end 3.9 1.85)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "0a1fb865-ccb8-4546-8776-8bc1b6cf26d3")
+	)
+	(fp_line
+		(start 3.9 -1.85)
+		(end -3.9 -1.85)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "016a0267-d00e-4af8-8849-fa6cbb41dccd")
+	)
+	(fp_line
+		(start -2.94 -1.05)
+		(end -2.94 -0.37)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "Dwgs.User")
+		(uuid "aea57990-e8c0-4507-9684-b9acf834c4ad")
+	)
+	(fp_line
+		(start -2.94 -0.37)
+		(end -1.600001 -0.37)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "Dwgs.User")
+		(uuid "07da2989-e74e-4362-9450-46b91965ae6f")
+	)
+	(fp_line
+		(start -2.94 0.35)
+		(end -2.94 1.03)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "Dwgs.User")
+		(uuid "d7c4e576-3ae1-4116-ba18-4a9241832d61")
+	)
+	(fp_line
+		(start -2.94 1.03)
+		(end -1.6 1.03)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "Dwgs.User")
+		(uuid "9c2ea714-2eaa-4d55-a0c4-993d2d95f829")
+	)
+	(fp_line
+		(start -1.600001 1.4)
+		(end 1.6 1.400001)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "Dwgs.User")
+		(uuid "78ff5cb9-0dad-402b-b14a-e66ac2eb1122")
+	)
+	(fp_line
+		(start -1.6 -1.400001)
+		(end -1.600001 1.4)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "Dwgs.User")
+		(uuid "958ef938-e7f6-4ebe-a49e-3065160fa9e2")
+	)
+	(fp_line
+		(start -1.6 -1.400001)
+		(end 1.600001 -1.4)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "Dwgs.User")
+		(uuid "2ea4f17c-9a33-4337-bd4d-1f6800aa85de")
+	)
+	(fp_line
+		(start -1.6 -1.05)
+		(end -2.94 -1.05)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "Dwgs.User")
+		(uuid "9f41e390-a7db-48f2-a371-1fb1f8d82e9b")
+	)
+	(fp_line
+		(start -1.6 0.35)
+		(end -2.94 0.35)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "Dwgs.User")
+		(uuid "e47171df-6420-42b3-8ed7-55b19ccab388")
+	)
+	(fp_line
+		(start -1.6 0.7)
+		(end -0.8 1.400001)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "Dwgs.User")
+		(uuid "8e04fa8c-52ed-4ce2-8525-c7f47861e8c8")
+	)
+	(fp_line
+		(start 1.6 -0.369999)
+		(end 2.94 -0.369999)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "Dwgs.User")
+		(uuid "ca75765b-37ec-471f-a893-f68fc9c4a626")
+	)
+	(fp_line
+		(start 1.6 1.03)
+		(end 2.94 1.03)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "Dwgs.User")
+		(uuid "02bf5484-8e7d-4ca9-8fb0-1211f31fa70e")
+	)
+	(fp_line
+		(start 1.600001 -1.4)
+		(end 1.6 1.400001)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "Dwgs.User")
+		(uuid "62cd692b-d4f9-499c-b65b-fd22c688ca4b")
+	)
+	(fp_line
+		(start 2.94 -1.05)
+		(end 1.6 -1.05)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "Dwgs.User")
+		(uuid "aed68b33-f6e6-4d14-9d7f-d60134a9819d")
+	)
+	(fp_line
+		(start 2.94 -0.369999)
+		(end 2.94 -1.05)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "Dwgs.User")
+		(uuid "8c321932-875a-4c51-ae01-700268c84561")
+	)
+	(fp_line
+		(start 2.94 0.35)
+		(end 1.6 0.35)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "Dwgs.User")
+		(uuid "73986eab-489c-4d92-a775-831da56362e1")
+	)
+	(fp_line
+		(start 2.94 1.03)
+		(end 2.94 0.35)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "Dwgs.User")
+		(uuid "561b17e0-ca54-49bb-847b-667e49a93a72")
+	)
+	(fp_line
+		(start -1.8 -1.55)
+		(end -1.8 1.55)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "Edge.Cuts")
+		(uuid "b3e93fd6-0f26-4c4d-ab8a-9cd553699bdd")
+	)
+	(fp_line
+		(start -1.8 1.55)
+		(end 1.8 1.55)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "Edge.Cuts")
+		(uuid "6bca103c-c32f-44ef-ae96-0981a91531d4")
+	)
+	(fp_line
+		(start 1.8 -1.55)
+		(end -1.8 -1.55)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "Edge.Cuts")
+		(uuid "c367f2e0-3be9-47aa-a2d2-08f7021c7aeb")
+	)
+	(fp_line
+		(start 1.8 1.55)
+		(end 1.8 -1.55)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "Edge.Cuts")
+		(uuid "7b918022-2829-4421-a8cc-78e510932566")
+	)
+	(pad "1" smd rect
+		(at 2.750001 -0.7)
+		(size 1.7 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "24d9d525-692f-407c-843b-d61167f22d89")
+	)
+	(pad "2" smd rect
+		(at 2.750001 0.7)
+		(size 1.7 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "d3c2d5e1-188d-4dbf-b7af-1826d19de8cc")
+	)
+	(pad "3" smd rect
+		(at -2.750001 0.7)
+		(size 1.7 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "ba1c27bc-6770-445a-82a5-9d92ebf07d45")
+	)
+	(pad "4" smd rect
+		(at -2.750001 -0.7)
+		(size 1.7 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "f659bea5-5335-4743-a730-600a05634c8d")
+	)
+	(embedded_fonts no)
+	(model "/Users/foostan/src/github.com/foostan/kbd/kicad-packages3D/kbd.3dshapes/YS-SK6812MINI-E.step"
+		(offset
+			(xyz 0 0 0.15)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 180 0 180)
+		)
+	)
+)

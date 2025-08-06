@@ -1,4 +1,4 @@
-26435630809036707
+26453175871063099
 Audio_Module
 Reverb_BTDR-1H
 Digital Reverberation Unit, http://www.belton.co.kr/inc/downfile.php?seq=17&file=pdf (footprint from http://www.uk-electronic.de/PDF/BTDR-1.pdf)
@@ -105609,6 +105609,13 @@ LED RGB NeoPixel Mini PLCC-4 3535
 8
 4
 keyboard-parts
+Breakaway_Tabs
+
+
+0
+0
+0
+keyboard-parts
 CherryMX_Hotswap
 
 
@@ -105622,3 +105629,66 @@ CherryMX_Hotswap_1.5u
 0
 2
 2
+keyboard-parts
+D3_SMD_v2
+Resitance 3 pas
+R
+0
+2
+2
+keyboard-parts
+LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm
+https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf
+LED RGB NeoPixel
+0
+4
+4
+keyboard-parts
+M2_HOLE_v2
+Mounting Hole 2.2mm, no annular, M2
+mounting hole 2.2mm no annular m2
+0
+0
+0
+keyboard-parts
+MJ-4PP-9_1side
+
+
+0
+4
+4
+keyboard-parts
+OLED_1side
+Connecteur 6 pins
+CONN DEV
+0
+4
+4
+keyboard-parts
+ProMicro_v3
+
+
+0
+24
+24
+keyboard-parts
+ResetSW_1side
+
+
+0
+2
+2
+keyboard-parts
+YS-SK6812MINI-E
+
+
+0
+4
+4
+keyboard-parts
+corne-logo-horizontal
+
+
+0
+0
+0
