@@ -36,13 +36,52 @@
 		(33 "B.Fab" user)
 	)
 	(setup
+		(stackup
+			(layer "F.SilkS"
+				(type "Top Silk Screen")
+			)
+			(layer "F.Paste"
+				(type "Top Solder Paste")
+			)
+			(layer "F.Mask"
+				(type "Top Solder Mask")
+				(thickness 0.01)
+			)
+			(layer "F.Cu"
+				(type "copper")
+				(thickness 0.035)
+			)
+			(layer "dielectric 1"
+				(type "core")
+				(thickness 1.51)
+				(material "FR4")
+				(epsilon_r 4.5)
+				(loss_tangent 0.02)
+			)
+			(layer "B.Cu"
+				(type "copper")
+				(thickness 0.035)
+			)
+			(layer "B.Mask"
+				(type "Bottom Solder Mask")
+				(thickness 0.01)
+			)
+			(layer "B.Paste"
+				(type "Bottom Solder Paste")
+			)
+			(layer "B.SilkS"
+				(type "Bottom Silk Screen")
+			)
+			(copper_finish "None")
+			(dielectric_constraints no)
+		)
 		(pad_to_mask_clearance 0.2)
 		(allow_soldermask_bridges_in_footprints no)
 		(tenting front back)
 		(aux_axis_origin 166.8645 95.15)
 		(grid_origin 20.1075 73.78)
 		(pcbplotparams
-			(layerselection 0x00000000_00000000_55555555_575555ff)
+			(layerselection 0x00000000_00000000_55555555_5755f5ff)
 			(plot_on_all_layers_selection 0x00000000_00000000_00000000_00000000)
 			(disableapertmacros no)
 			(usegerberextensions yes)
@@ -73,12 +112,12 @@
 			(hidednponfab no)
 			(sketchdnponfab yes)
 			(crossoutdnponfab yes)
-			(subtractmaskfromsilk no)
-			(outputformat 5)
+			(subtractmaskfromsilk yes)
+			(outputformat 1)
 			(mirror no)
 			(drillshape 0)
 			(scaleselection 1)
-			(outputdirectory "./svg")
+			(outputdirectory "./drill")
 		)
 	)
 	(net 0 "")
@@ -233,6 +272,7 @@
 		(property "Reference" "J1"
 			(at -0.85 4.95 270)
 			(layer "F.Fab")
+			(hide yes)
 			(uuid "421f1474-acc6-4bd3-aeff-c473af28ce79")
 			(effects
 				(font
@@ -404,6 +444,7 @@
 		(property "Reference" "J2"
 			(at 3.7 2.1 180)
 			(layer "F.Fab")
+			(hide yes)
 			(uuid "8ab159a8-1b21-4e70-8081-ed4a20578b9f")
 			(effects
 				(font
@@ -491,7 +532,7 @@
 			(uuid "a03f9b6d-1b79-4e23-83af-180b382ee47f")
 		)
 		(fp_text user "OLED"
-			(at 3.906 -2.284 0)
+			(at 6.181389 2.212452 0)
 			(layer "F.SilkS")
 			(uuid "f6344267-33ce-4902-a7f4-0e1e8615378c")
 			(effects
@@ -9303,6 +9344,7 @@
 		(property "Reference" "J3"
 			(at -0.85 4.95 90)
 			(layer "F.Fab")
+			(hide yes)
 			(uuid "e858fc18-705a-48c4-b50f-53f79aa27dac")
 			(effects
 				(font
@@ -9474,6 +9516,7 @@
 		(property "Reference" "J4"
 			(at 3.7 2.1 180)
 			(layer "F.Fab")
+			(hide yes)
 			(uuid "597e52e2-da23-46d6-803a-f35f583518a7")
 			(effects
 				(font
@@ -9561,7 +9604,7 @@
 			(uuid "06ea6db7-e470-475d-b3a1-b7c2dc8126c7")
 		)
 		(fp_text user "OLED"
-			(at 3.75 -2.19 0)
+			(at 1.592916 2.085753 0)
 			(layer "F.SilkS")
 			(uuid "7c2ff339-05fb-42e2-8e05-c16e215035bb")
 			(effects
@@ -19865,7 +19908,6 @@
 		(embedded_fonts no)
 	)
 	(footprint "kbd:ProMicro_v3"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f1c83e1")
 		(at 134.8125 46.42)
@@ -19873,7 +19915,7 @@
 			(at -0.1 -0.05 270)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "bfc4fa71-d7a2-4147-9329-76afec8a1653")
+			(uuid "ccbc5bc4-cb66-43af-ba35-62960b7ad814")
 			(effects
 				(font
 					(size 1 1)
@@ -19885,7 +19927,7 @@
 			(at -0.45 -17 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "b7738360-26c8-42ee-a5fb-ca7727a166c8")
+			(uuid "6a42862d-9b02-4f75-86d0-9e1930b2e3e0")
 			(effects
 				(font
 					(size 1 1)
@@ -19897,7 +19939,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "4ee6b518-285e-4be6-80d9-d56c9626d18f")
+			(uuid "82ec0977-ea91-49e7-99b4-7f92c0d087e6")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19909,7 +19951,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "d2a39397-75e9-4b24-afd7-5025a2a95d3a")
+			(uuid "1e312e4a-079a-47da-ade5-010db5b03c5c")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20261,7 +20303,7 @@
 				)
 			)
 		)
-		(fp_text user "MicroUSB"
+		(fp_text user "Type-C USB"
 			(at -0.05 -18.95 0)
 			(layer "F.SilkS")
 			(uuid "3281c0c7-c49b-4e35-bb27-0cfc929dcf3f")
@@ -20356,7 +20398,7 @@
 				)
 			)
 		)
-		(fp_text user "MicroUSB"
+		(fp_text user "Type-C USB"
 			(at -0.05 -18.95 0)
 			(layer "F.SilkS")
 			(uuid "5df5c75a-a209-4381-ab19-d44ef4255439")
@@ -20740,7 +20782,6 @@
 		)
 	)
 	(footprint "kbd:ProMicro_v3"
-		(locked yes)
 		(layer "F.Cu")
 		(uuid "00000000-0000-0000-0000-00005f1c8422")
 		(at 161.9875 46.39)
@@ -20748,7 +20789,7 @@
 			(at -0.1 -0.05 270)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "9f685415-00a0-4bf8-909c-75c46a0854b3")
+			(uuid "9729b6a0-fa58-4c15-ac1f-b822d2b1294e")
 			(effects
 				(font
 					(size 1 1)
@@ -20760,7 +20801,7 @@
 			(at -0.45 -17 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "8b2842b3-3b8c-44a6-83ea-9f22cc90813b")
+			(uuid "c8a4adbb-2d03-492e-9e66-4339e933e566")
 			(effects
 				(font
 					(size 1 1)
@@ -20772,7 +20813,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "23572c62-08c8-447f-8d7c-9d636a07aaae")
+			(uuid "08a31a57-2db7-4c25-9948-50d59a2267a3")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20784,7 +20825,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "64f1053b-33e1-45b6-93ed-09960de813c4")
+			(uuid "ab5077a7-cea7-4f98-827b-0fc96e3fdab8")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -21243,7 +21284,7 @@
 				)
 			)
 		)
-		(fp_text user "MicroUSB"
+		(fp_text user "Type-C USB"
 			(at -0.05 -18.95 0)
 			(layer "F.SilkS")
 			(uuid "91cf32c1-50f2-4bf7-97a5-7c9411bcff14")
@@ -21254,7 +21295,7 @@
 				)
 			)
 		)
-		(fp_text user "MicroUSB"
+		(fp_text user "Type-C USB"
 			(at -0.05 -18.95 0)
 			(layer "F.SilkS")
 			(uuid "9bf6b9bd-a66f-431f-a0cd-ac9214c2011e")
@@ -21685,6 +21726,7 @@
 		(property "Reference" "REF**"
 			(at -0.05 -2.4 0)
 			(layer "F.Fab")
+			(hide yes)
 			(uuid "9ac180b4-68d0-4e00-862b-9fff345be7b6")
 			(effects
 				(font
@@ -21801,6 +21843,7 @@
 		(property "Reference" "REF**"
 			(at -0.05 -2.4 0)
 			(layer "F.Fab")
+			(hide yes)
 			(uuid "aebe75ac-db14-4936-aede-148b0a446582")
 			(effects
 				(font
@@ -21917,6 +21960,7 @@
 		(property "Reference" "REF**"
 			(at -0.05 -2.4 0)
 			(layer "F.Fab")
+			(hide yes)
 			(uuid "d9a0285b-c53b-4d91-bbb9-eadfc0d14042")
 			(effects
 				(font
@@ -22033,6 +22077,7 @@
 		(property "Reference" "REF**"
 			(at -0.05 -2.4 0)
 			(layer "F.Fab")
+			(hide yes)
 			(uuid "ac3377d2-d6cd-4248-b2ed-42519d565b08")
 			(effects
 				(font
@@ -22517,8 +22562,8 @@
 		(uuid "4e35104c-e143-4fd8-a7dd-bd8ab34f3f56")
 		(at 135.097843 28.847598 180)
 		(descr "Ultraminiature Surface Mount Slide Switch, right-angle, https://www.ckswitches.com/media/1424/pcm.pdf")
-		(property "Reference" "REF**"
-			(at 0 -3.2 0)
+		(property "Reference" "ON            OFF"
+			(at -0.121215 1.117902 0)
 			(layer "F.SilkS")
 			(uuid "97b7f7e5-18e8-4685-817e-dd7c7be56e63")
 			(effects
@@ -22934,8 +22979,8 @@
 		(at 163.296455 63.58282 180)
 		(descr "JST PH series connector, S2B-PH-K (http://www.jst-mfg.com/product/pdf/eng/ePH.pdf), generated with kicad-footprint-generator")
 		(tags "connector JST PH horizontal")
-		(property "Reference" "REF**"
-			(at 1 -2.55 0)
+		(property "Reference" "-   +"
+			(at 1.030312 7.471931 0)
 			(layer "F.SilkS")
 			(uuid "d95726a1-8950-40a4-842b-a66281aad32a")
 			(effects
@@ -22945,8 +22990,8 @@
 				)
 			)
 		)
-		(property "Value" "JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal"
-			(at 1 7.45 0)
+		(property "Value" "JST-PH-2Pin"
+			(at 0.810868 8.788591 0)
 			(layer "F.Fab")
 			(uuid "4ec06e90-e1d3-41a2-b1ff-003fed21b949")
 			(effects
@@ -23382,7 +23427,7 @@
 			(uuid "fe4b64c0-be78-4c43-9ec7-5633815ce9e5")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 1 2.5 0)
+			(at 1.308955 4.80282 0)
 			(layer "F.Fab")
 			(uuid "83266b61-dae1-4670-83f4-5011bebecb44")
 			(effects
@@ -23430,10 +23475,10 @@
 		(at 135.788333 63.58282 180)
 		(descr "JST PH series connector, S2B-PH-K (http://www.jst-mfg.com/product/pdf/eng/ePH.pdf), generated with kicad-footprint-generator")
 		(tags "connector JST PH horizontal")
-		(property "Reference" "REF**"
-			(at 1 -2.55 0)
+		(property "Reference" "-   +"
+			(at 1 7.30282 0)
 			(layer "F.SilkS")
-			(uuid "ff853214-7336-4122-a894-42e59738bc0b")
+			(uuid "297756e0-2dc1-4af8-8103-0ee607a19640")
 			(effects
 				(font
 					(size 1 1)
@@ -23441,10 +23486,10 @@
 				)
 			)
 		)
-		(property "Value" "JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal"
-			(at 1 7.45 0)
+		(property "Value" "JST-PH-2Pin"
+			(at 0.905125 8.358616 0)
 			(layer "F.Fab")
-			(uuid "f46858a5-6bcf-47fa-ba38-6a3b96c8e48c")
+			(uuid "29cdcdfb-34fc-42d3-b1ef-67cdae36a722")
 			(effects
 				(font
 					(size 1 1)
@@ -23456,7 +23501,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "d1dd2e8c-8914-46b1-91bb-f04e77b2adee")
+			(uuid "5858fa8d-7ebc-4277-b966-aba0d8089dbf")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -23468,7 +23513,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "b667e70c-c09b-45b6-babc-3f7aac4a65dc")
+			(uuid "ebb9254c-e397-4493-9799-e58611df2b2b")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -23878,7 +23923,7 @@
 			(uuid "1c70b99f-380d-447f-af7f-93e2fdfd1b74")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 1 2.5 0)
+			(at 1 4.80282 0)
 			(layer "F.Fab")
 			(uuid "49ba7c66-d491-4f0b-a3d4-e8352011eb3c")
 			(effects
@@ -23925,8 +23970,8 @@
 		(uuid "f1c102a6-9313-4707-ba50-bdcb0951f864")
 		(at 161.967827 28.847598 180)
 		(descr "Ultraminiature Surface Mount Slide Switch, right-angle, https://www.ckswitches.com/media/1424/pcm.pdf")
-		(property "Reference" "REF**"
-			(at 0 -3.2 0)
+		(property "Reference" "ON            OFF"
+			(at -0.139983 1.020275 0)
 			(layer "F.SilkS")
 			(uuid "c7a088e6-85a3-42b4-9729-67c7373a27cf")
 			(effects
@@ -27808,6 +27853,7 @@
 		(property "Reference" "LED7"
 			(at -0.03 2.9075 0)
 			(layer "B.SilkS")
+			(hide yes)
 			(uuid "801b367b-fb58-477c-99b5-38100f72c336")
 			(effects
 				(font
@@ -28143,6 +28189,7 @@
 		(property "Reference" "LED8"
 			(at -6.46 0.8375 0)
 			(layer "B.SilkS")
+			(hide yes)
 			(uuid "d5fa22d8-3759-4979-960d-a5be02e7484c")
 			(effects
 				(font
@@ -28478,6 +28525,7 @@
 		(property "Reference" "LED9"
 			(at -0.03 2.9075 0)
 			(layer "B.SilkS")
+			(hide yes)
 			(uuid "d7ff027d-8aa2-414d-89e5-e1d62876ba15")
 			(effects
 				(font
@@ -28813,6 +28861,7 @@
 		(property "Reference" "LED10"
 			(at -6.46 0.8375 0)
 			(layer "B.SilkS")
+			(hide yes)
 			(uuid "51e5a38b-7a93-491e-9695-6d8e25e00bb3")
 			(effects
 				(font
@@ -29148,6 +29197,7 @@
 		(property "Reference" "LED11"
 			(at -0.03 2.9075 0)
 			(layer "B.SilkS")
+			(hide yes)
 			(uuid "b0eda1fb-39e0-4b94-9270-853a368fa9e1")
 			(effects
 				(font
@@ -29483,6 +29533,7 @@
 		(property "Reference" "LED12"
 			(at -6.46 0.8375 0)
 			(layer "B.SilkS")
+			(hide yes)
 			(uuid "0a442f91-ad40-4e03-8169-b7950937f648")
 			(effects
 				(font
@@ -29818,6 +29869,7 @@
 		(property "Reference" "LED13"
 			(at -0.03 2.9075 0)
 			(layer "B.SilkS")
+			(hide yes)
 			(uuid "be0b4a59-2f24-42d1-b76c-630769b88470")
 			(effects
 				(font
@@ -30153,6 +30205,7 @@
 		(property "Reference" "LED14"
 			(at -6.46 0.8375 0)
 			(layer "B.SilkS")
+			(hide yes)
 			(uuid "d9424d4c-c387-41df-948f-72b296e9e69e")
 			(effects
 				(font
@@ -30488,6 +30541,7 @@
 		(property "Reference" "LED15"
 			(at -0.03 2.9075 0)
 			(layer "B.SilkS")
+			(hide yes)
 			(uuid "d8e0ea13-be94-4838-a137-6f1645431db7")
 			(effects
 				(font
@@ -30823,6 +30877,7 @@
 		(property "Reference" "LED16"
 			(at -0.03 2.9075 0)
 			(layer "B.SilkS")
+			(hide yes)
 			(uuid "e703b089-c7ee-4ab2-aabb-93141a7f40ef")
 			(effects
 				(font
@@ -31158,6 +31213,7 @@
 		(property "Reference" "LED17"
 			(at -0.03 2.9075 0)
 			(layer "B.SilkS")
+			(hide yes)
 			(uuid "d043cf31-e64b-4fe0-9f60-c5adf48fa2e1")
 			(effects
 				(font
@@ -31493,6 +31549,7 @@
 		(property "Reference" "LED18"
 			(at -0.03 2.9075 0)
 			(layer "B.SilkS")
+			(hide yes)
 			(uuid "c605831b-67d4-47d8-8094-1709023402de")
 			(effects
 				(font
@@ -31828,6 +31885,7 @@
 		(property "Reference" "LED19"
 			(at -0.03 2.9075 0)
 			(layer "B.SilkS")
+			(hide yes)
 			(uuid "3b2e39cc-c313-4eb4-824c-b03f15aa65a6")
 			(effects
 				(font
@@ -32163,6 +32221,7 @@
 		(property "Reference" "LED20"
 			(at -0.03 2.9075 0)
 			(layer "B.SilkS")
+			(hide yes)
 			(uuid "87119af8-6cc2-406e-b7b7-0aea154054c9")
 			(effects
 				(font
@@ -32498,6 +32557,7 @@
 		(property "Reference" "LED21"
 			(at -0.03 2.9075 0)
 			(layer "B.SilkS")
+			(hide yes)
 			(uuid "064e3e34-8fdb-4e4b-ab48-51acf8d5a294")
 			(effects
 				(font
@@ -32833,6 +32893,7 @@
 		(property "Reference" "LED22"
 			(at -6.46 0.8375 0)
 			(layer "B.SilkS")
+			(hide yes)
 			(uuid "3851823c-73c2-4ac0-883e-ddc6a91817a0")
 			(effects
 				(font
@@ -33168,6 +33229,7 @@
 		(property "Reference" "LED24"
 			(at -6.46 0.8375 0)
 			(layer "B.SilkS")
+			(hide yes)
 			(uuid "00ea3bcf-5e50-4116-b567-c7572c5dff1c")
 			(effects
 				(font
@@ -33503,6 +33565,7 @@
 		(property "Reference" "LED27"
 			(at 0.227284 2.768668 60)
 			(layer "B.SilkS")
+			(hide yes)
 			(uuid "049dbe9c-512b-4389-aa75-c2c85156a9b4")
 			(effects
 				(font
@@ -33840,6 +33903,7 @@
 		(property "Reference" "LED1"
 			(at -0.01 -0.135 0)
 			(layer "B.SilkS")
+			(hide yes)
 			(uuid "749b293e-5a52-4c4e-ba27-3868ad720718")
 			(effects
 				(font
@@ -34080,6 +34144,7 @@
 		(property "Reference" "LED2"
 			(at -0.06 -0.14 0)
 			(layer "B.SilkS")
+			(hide yes)
 			(uuid "a548df47-1585-4dcc-b887-647a0837055a")
 			(effects
 				(font
@@ -34320,6 +34385,7 @@
 		(property "Reference" "LED3"
 			(at -0.08 -0.14 0)
 			(layer "B.SilkS")
+			(hide yes)
 			(uuid "a2338bcf-4c72-4b16-a625-f097a49784aa")
 			(effects
 				(font
@@ -34560,6 +34626,7 @@
 		(property "Reference" "LED5"
 			(at -0.13 -0.02 0)
 			(layer "B.SilkS")
+			(hide yes)
 			(uuid "bb405995-be5b-4e0c-9fe6-afe8ee187dfc")
 			(effects
 				(font
@@ -34800,6 +34867,7 @@
 		(property "Reference" "LED6"
 			(at -0.05 -0.08 0)
 			(layer "B.SilkS")
+			(hide yes)
 			(uuid "a8637a65-ea8d-4e66-a004-fe99b1c58f3b")
 			(effects
 				(font
@@ -35040,6 +35108,7 @@
 		(property "Reference" "LED28"
 			(at -0.2 -0.01 0)
 			(layer "B.SilkS")
+			(hide yes)
 			(uuid "6f741128-67fe-4dcd-9613-f7a9ef06f74b")
 			(effects
 				(font
@@ -35280,6 +35349,7 @@
 		(property "Reference" "LED29"
 			(at -0.2 -0.01 0)
 			(layer "B.SilkS")
+			(hide yes)
 			(uuid "e8507775-fc1d-4d46-abe7-143219afd057")
 			(effects
 				(font
@@ -35520,6 +35590,7 @@
 		(property "Reference" "LED30"
 			(at -0.2 -0.01 0)
 			(layer "B.SilkS")
+			(hide yes)
 			(uuid "2245011d-f622-437b-ae31-f64dd76a5f84")
 			(effects
 				(font
@@ -35760,6 +35831,7 @@
 		(property "Reference" "LED31"
 			(at -0.2 -0.01 0)
 			(layer "B.SilkS")
+			(hide yes)
 			(uuid "125ea37b-5a0a-4427-ac5a-9dfb5404fceb")
 			(effects
 				(font
@@ -36000,6 +36072,7 @@
 		(property "Reference" "LED32"
 			(at -0.2 -0.01 0)
 			(layer "B.SilkS")
+			(hide yes)
 			(uuid "797a6772-eb10-4a8a-b68c-71c77fef83b8")
 			(effects
 				(font
@@ -36240,6 +36313,7 @@
 		(property "Reference" "LED33"
 			(at -0.32 17.6875 0)
 			(layer "B.SilkS")
+			(hide yes)
 			(uuid "bcf1f3be-25e6-4ea3-bc0f-97baf16c55e1")
 			(effects
 				(font
@@ -36490,6 +36564,7 @@
 		(property "Reference" "LED43"
 			(at -0.12 2.9875 0)
 			(layer "B.SilkS")
+			(hide yes)
 			(uuid "a5378a81-1ffb-4aa9-a805-c45635378986")
 			(effects
 				(font
@@ -36825,6 +36900,7 @@
 		(property "Reference" "LED44"
 			(at -0.12 2.9875 0)
 			(layer "B.SilkS")
+			(hide yes)
 			(uuid "c9a19249-7d47-4a09-b2b6-50bcca9daecd")
 			(effects
 				(font
@@ -37160,6 +37236,7 @@
 		(property "Reference" "LED45"
 			(at -0.12 2.9875 0)
 			(layer "B.SilkS")
+			(hide yes)
 			(uuid "52b8d1af-57ea-4b40-8221-14fdd147e475")
 			(effects
 				(font
@@ -37495,6 +37572,7 @@
 		(property "Reference" "LED46"
 			(at -0.12 2.9875 0)
 			(layer "B.SilkS")
+			(hide yes)
 			(uuid "4b69eb78-4b19-45e4-8bbc-62fd59fd325d")
 			(effects
 				(font
@@ -37830,6 +37908,7 @@
 		(property "Reference" "LED47"
 			(at -0.12 2.9875 0)
 			(layer "B.SilkS")
+			(hide yes)
 			(uuid "949d7a22-5c4f-4a5a-837b-f07789a73398")
 			(effects
 				(font
@@ -38165,6 +38244,7 @@
 		(property "Reference" "LED48"
 			(at -0.12 2.9875 0)
 			(layer "B.SilkS")
+			(hide yes)
 			(uuid "ee8d69c0-db80-49ea-a8c1-992815b0fd2e")
 			(effects
 				(font
@@ -38500,6 +38580,7 @@
 		(property "Reference" "LED49"
 			(at -6.55 0.9175 0)
 			(layer "B.SilkS")
+			(hide yes)
 			(uuid "9364b468-0eda-4f8a-bc6c-c2e98145da27")
 			(effects
 				(font
@@ -38835,6 +38916,7 @@
 		(property "Reference" "LED50"
 			(at 0.15539 2.48 0)
 			(layer "B.SilkS")
+			(hide yes)
 			(uuid "935998cb-5391-4788-b471-94b466a570f1")
 			(effects
 				(font
@@ -39170,6 +39252,7 @@
 		(property "Reference" "LED51"
 			(at -6.55 0.9175 0)
 			(layer "B.SilkS")
+			(hide yes)
 			(uuid "2542ccf1-6a67-4c16-bd5d-81cdf4ef791c")
 			(effects
 				(font
@@ -39505,6 +39588,7 @@
 		(property "Reference" "LED52"
 			(at -0.226454 2.77723 0)
 			(layer "B.SilkS")
+			(hide yes)
 			(uuid "397df4cb-ab1a-4689-80b2-69134df7ae09")
 			(effects
 				(font
@@ -39840,6 +39924,7 @@
 		(property "Reference" "LED53"
 			(at 0.031182 2.833988 15)
 			(layer "B.SilkS")
+			(hide yes)
 			(uuid "3e69dcab-b95e-47e6-92c4-80ad1ae624e5")
 			(effects
 				(font
@@ -43640,6 +43725,7 @@
 		(property "Reference" "LED25"
 			(at -0.03 2.9075 0)
 			(layer "B.SilkS")
+			(hide yes)
 			(uuid "26134494-a560-4e5e-b26f-b4c4e70d2b3f")
 			(effects
 				(font
@@ -43975,6 +44061,7 @@
 		(property "Reference" "LED26"
 			(at -0.039238 2.830971 165)
 			(layer "B.SilkS")
+			(hide yes)
 			(uuid "7e1595b1-f68f-46e5-87dd-2943df6bfb11")
 			(effects
 				(font
@@ -44312,6 +44399,7 @@
 		(property "Reference" "LED4"
 			(at -0.13 -0.165 0)
 			(layer "B.SilkS")
+			(hide yes)
 			(uuid "a2f95f44-d1a1-4660-83b4-542dedec0053")
 			(effects
 				(font
@@ -44550,6 +44638,7 @@
 		(property "Reference" "LED23"
 			(at -0.03 2.9075 0)
 			(layer "B.SilkS")
+			(hide yes)
 			(uuid "67031bb6-37bc-4207-ac00-2c3e420419b7")
 			(effects
 				(font
@@ -44885,6 +44974,7 @@
 		(property "Reference" "LED34"
 			(at -0.12 2.9875 0)
 			(layer "B.SilkS")
+			(hide yes)
 			(uuid "051a13ac-17d0-424f-8e3d-c83fb3af2e05")
 			(effects
 				(font
@@ -45220,6 +45310,7 @@
 		(property "Reference" "LED35"
 			(at -6.55 0.9175 0)
 			(layer "B.SilkS")
+			(hide yes)
 			(uuid "60547671-8fc2-470d-b118-e8edf329fe80")
 			(effects
 				(font
@@ -45555,6 +45646,7 @@
 		(property "Reference" "LED36"
 			(at -0.12 2.9875 0)
 			(layer "B.SilkS")
+			(hide yes)
 			(uuid "29442890-a32a-487c-9f45-db77d31e4b59")
 			(effects
 				(font
@@ -45890,6 +45982,7 @@
 		(property "Reference" "LED37"
 			(at -6.55 0.9175 0)
 			(layer "B.SilkS")
+			(hide yes)
 			(uuid "9a2e0b9b-1822-41a6-a0ec-2184c68a0593")
 			(effects
 				(font
@@ -46225,6 +46318,7 @@
 		(property "Reference" "LED38"
 			(at -0.12 2.9875 0)
 			(layer "B.SilkS")
+			(hide yes)
 			(uuid "c1d8ca71-40c1-4757-9d1a-328cd5283cfb")
 			(effects
 				(font
@@ -46560,6 +46654,7 @@
 		(property "Reference" "LED39"
 			(at -6.55 0.9175 0)
 			(layer "B.SilkS")
+			(hide yes)
 			(uuid "1439ab94-d425-4095-b0b3-d9643c5d3015")
 			(effects
 				(font
@@ -46895,6 +46990,7 @@
 		(property "Reference" "LED40"
 			(at -0.12 2.9875 0)
 			(layer "B.SilkS")
+			(hide yes)
 			(uuid "fa891ee9-3b41-467d-8c25-4b8519b7e0d8")
 			(effects
 				(font
@@ -47230,6 +47326,7 @@
 		(property "Reference" "LED41"
 			(at -6.55 0.9175 0)
 			(layer "B.SilkS")
+			(hide yes)
 			(uuid "eaaa83f1-afb9-4fa5-a3dd-60a635e9737e")
 			(effects
 				(font
@@ -47565,6 +47662,7 @@
 		(property "Reference" "LED42"
 			(at -0.12 2.9875 0)
 			(layer "B.SilkS")
+			(hide yes)
 			(uuid "1f6c617b-d83f-47d9-aefd-cf678f97f9cf")
 			(effects
 				(font
@@ -48098,6 +48196,7 @@
 		(property "Reference" "LED54"
 			(at -0.12 2.9875 120)
 			(layer "B.SilkS")
+			(hide yes)
 			(uuid "a5ea1a7b-3486-42cd-8737-28bd500a6a1c")
 			(effects
 				(font
@@ -48433,6 +48532,7 @@
 		(property "Reference" "REF**"
 			(at -0.05 2.4 0)
 			(layer "B.Fab")
+			(hide yes)
 			(uuid "8521c14c-4dab-40a2-9ee0-241a5053254a")
 			(effects
 				(font
@@ -48551,6 +48651,7 @@
 		(property "Reference" "REF**"
 			(at -0.05 2.4 0)
 			(layer "B.Fab")
+			(hide yes)
 			(uuid "347919b3-1fc2-48fb-8d73-b83b1f306477")
 			(effects
 				(font
@@ -48669,6 +48770,7 @@
 		(property "Reference" "REF**"
 			(at -0.05 2.4 0)
 			(layer "B.Fab")
+			(hide yes)
 			(uuid "b7a24194-bf3d-47e2-a933-109b0544a3a6")
 			(effects
 				(font
@@ -48787,6 +48889,7 @@
 		(property "Reference" "REF**"
 			(at -0.05 2.4 0)
 			(layer "B.Fab")
+			(hide yes)
 			(uuid "6cfe135c-948f-4a1e-8f3b-23ca468f82de")
 			(effects
 				(font
