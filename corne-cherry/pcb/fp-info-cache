@@ -1,4 +1,4 @@
-26432121801218670
+26435630809036707
 Audio_Module
 Reverb_BTDR-1H
 Digital Reverberation Unit, http://www.belton.co.kr/inc/downfile.php?seq=17&file=pdf (footprint from http://www.uk-electronic.de/PDF/BTDR-1.pdf)
@@ -105608,3 +105608,17 @@ LED RGB NeoPixel Mini PLCC-4 3535
 0
 8
 4
+keyboard-parts
+CherryMX_Hotswap
+
+
+0
+2
+2
+keyboard-parts
+CherryMX_Hotswap_1.5u
+
+
+0
+2
+2
