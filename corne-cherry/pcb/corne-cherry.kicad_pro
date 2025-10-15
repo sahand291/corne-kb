@@ -497,7 +497,7 @@
       "gencad": "",
       "idf": "",
       "netlist": "corne-cherry.net",
-      "plot": "./drill-files",
+      "plot": "out/gerber/",
       "pos_files": "",
       "specctra_dsn": "",
       "step": "",
